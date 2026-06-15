@@ -164,7 +164,7 @@ The app will be available at `http://localhost:5173`.
 ## Demo Video
 
 > _Add your Loom/YouTube link here before submitting._
-
+https://www.youtube.com/watch?v=4W5sOo-5Oc4
 ---
 
 This project is a part of a hackathon run by https://katomaran.com
